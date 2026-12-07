@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Reagvis Labs — Private</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<div class="gate">
+  <form class="gate-card" method="post" action="unlock" id="f" autocomplete="off">
+    <img src="static/logo.png" alt="Reagvis Labs">
+    <div class="eyebrow">ReagDoc</div>
+    <h1>ReagDoc <em>demo.</em></h1>
+    <p>Enter the access code to continue.</p>
+    <div class="pin" id="pin"></div>
+    <input type="hidden" name="pin" id="pinval">
+    <div class="err" id="err" role="alert"></div>
+    <button class="btn" type="submit">Open demos</button>
+    <small>Confidential · Reagvis Labs Pvt. Ltd.</small>
+  </form>
+</div>
+<script>
+(function () {
+  var N = __PIN_LEN__, box = document.getElementById('pin'), f = document.getElementById('f');
+  var e = new URLSearchParams(location.search).get('e');
+  if (e === '1') document.getElementById('err').textContent = 'That code didn’t work. Try again.';
+  if (e === 'wait') document.getElementById('err').textContent = 'Too many tries. Wait a few minutes.';
+  if (e) history.replaceState(null, '', location.pathname);
+  for (var i = 0; i < N; i++) {
+    var inp = document.createElement('input');
+    inp.inputMode = 'numeric'; inp.maxLength = 1; inp.setAttribute('aria-label', 'Digit ' + (i + 1));
+    box.appendChild(inp);
+  }
+  var ins = box.querySelectorAll('input');
+  ins[0].focus();
+  ins.forEach(function (inp, i) {
+    inp.addEventListener('input', function () {
+      var d = inp.value.replace(/\D/g, '');
+      if (d.length > 1) { // pasted
+        d.split('').slice(0, N - i).forEach(function (c, k) { ins[i + k].value = c; });
+        (ins[Math.min(i + d.length, N - 1)]).focus();
+      } else { inp.value = d; if (d && i < N - 1) ins[i + 1].focus(); }
+      if ([].every.call(ins, function (x) { return x.value; })) f.requestSubmit();
+    });
+    inp.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Backspace' && !inp.value && i > 0) ins[i - 1].focus();
+    });
+  });
+  f.addEventListener('submit', function () {
+    document.getElementById('pinval').value = [].map.call(ins, function (x) { return x.value; }).join('');
+  });
+})();
+</script>
+</body>
+</html>

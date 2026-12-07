@@ -1,0 +1,382 @@
+{
+  "title": "ReagDoc Demo",
+  "eyebrow": "ReagDoc · reagdoc.com",
+  "tagline": "Write the paper where you write code.",
+  "taglineEm": "where you write code",
+  "subtitle": "Code likhne ke saath-saath paper bhi usi se likh liya. Link your paper to a GitHub repo: push from anywhere and the change lands in ReagDoc with the PDF already recompiled.",
+  "sections": [
+    {
+      "id": "hero",
+      "label": "The full demo",
+      "intro": "From code to compiled paper, in one take.",
+      "featured": true,
+      "items": [
+        {
+          "title": "Code to paper, end to end",
+          "text": "The ReagDoc editor and live PDF, then GitHub sync both ways: a commit made on GitHub appears in the open paper within seconds and the PDF recompiles, and an edit in ReagDoc is committed back automatically. Then a quick tour of everything else.",
+          "tag": "Full demo",
+          "duration": "1 min",
+          "video": "media/reagdoc-demo-full-1080p.mp4",
+          "poster": "media/reagdoc-demo-full-poster.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Link",
+              "title": "Your paper, linked to GitHub",
+              "text": "The ReagDoc project is connected to a repository."
+            },
+            {
+              "start": 9,
+              "tag": "Push",
+              "title": "Change it on GitHub",
+              "text": "A new paragraph is added to sections/method.tex and committed."
+            },
+            {
+              "start": 22.5,
+              "tag": "ReagDoc",
+              "title": "It appears in seconds",
+              "text": "The open editor updates, a toast shows who changed it, the PDF recompiles."
+            },
+            {
+              "start": 35,
+              "tag": "History",
+              "title": "Tracked in History",
+              "text": "The change is labelled “Pulled from GitHub”."
+            },
+            {
+              "start": 39,
+              "tag": "Sync back",
+              "title": "Edit in ReagDoc",
+              "text": "About a minute after you stop typing, it’s committed back automatically."
+            },
+            {
+              "start": 52,
+              "tag": "Tour",
+              "title": "Everything else",
+              "text": "Quick file search, ready templates and a live PDF beside your source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "label": "Feature clips",
+      "intro": "One to two minutes each.",
+      "items": [
+        {
+          "tag": "Editor",
+          "title": "Editor & live PDF",
+          "text": "Type in main.tex, recompile in a blink, and switch between the code and visual views.",
+          "duration": "0:54",
+          "video": "media/reagdoc-clip-editor.mp4",
+          "poster": "media/reagdoc-clip-editor.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Layout",
+              "title": "Source and PDF side by side",
+              "text": "The LaTeX source on the left, the compiled PDF on the right."
+            },
+            {
+              "start": 9,
+              "tag": "Edit",
+              "title": "Type as you normally would",
+              "text": "The paper title is edited in main.tex."
+            },
+            {
+              "start": 21,
+              "tag": "Compile",
+              "title": "Recompile in a blink",
+              "text": "The pen-drawn loader runs and the PDF shows the new title."
+            },
+            {
+              "start": 39,
+              "tag": "Visual",
+              "title": "Switch to Visual",
+              "text": "A cleaner, readable view of the same source."
+            }
+          ]
+        },
+        {
+          "tag": "Templates",
+          "title": "Templates",
+          "text": "Start from IEEE, Springer or thesis templates and get a compiled project in one click.",
+          "duration": "0:57",
+          "video": "media/reagdoc-clip-templates.mp4",
+          "poster": "media/reagdoc-clip-templates.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Browse",
+              "title": "Ready-made templates",
+              "text": "Papers, reports and theses on one page."
+            },
+            {
+              "start": 11,
+              "tag": "Filter",
+              "title": "Filter by type",
+              "text": "Journal papers, theses and dissertations, or conference papers."
+            },
+            {
+              "start": 31,
+              "tag": "Use",
+              "title": "Use this template",
+              "text": "Pick one and click once."
+            },
+            {
+              "start": 37,
+              "tag": "Ready",
+              "title": "A compiled paper",
+              "text": "ReagDoc creates the project and compiles it, ready to edit."
+            }
+          ]
+        },
+        {
+          "tag": "Templates",
+          "title": "Switch format in one click",
+          "text": "Turn a Springer paper into IEEE format (or back) and see exactly what changed.",
+          "duration": "0:24",
+          "video": "media/reagdoc-clip-template-switch.mp4",
+          "poster": "media/reagdoc-clip-template-switch-poster.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Springer",
+              "title": "A paper in Springer LNCS format",
+              "text": "The starting point: a paper set in Springer LNCS."
+            },
+            {
+              "start": 4,
+              "tag": "Switch",
+              "title": "File → Switch template",
+              "text": "Pick the target format from the File menu."
+            },
+            {
+              "start": 10,
+              "tag": "Review",
+              "title": "What changes and what to check",
+              "text": "ReagDoc lists what it changes and what you should check."
+            },
+            {
+              "start": 16,
+              "tag": "IEEE",
+              "title": "Copy opens and compiles in IEEE format",
+              "text": "A copy of the paper opens, compiled in IEEE format."
+            }
+          ]
+        },
+        {
+          "tag": "Files",
+          "title": "File tree",
+          "text": "Quick file search, drag-and-drop folders, and Save file or project as.",
+          "duration": "0:50",
+          "video": "media/reagdoc-clip-files.mp4",
+          "poster": "media/reagdoc-clip-files.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Tree",
+              "title": "One file tree",
+              "text": "Folders, sections, figures and references together."
+            },
+            {
+              "start": 11,
+              "tag": "Search",
+              "title": "Find any file with Ctrl+P",
+              "text": "Type a few letters and open it straight from the result."
+            },
+            {
+              "start": 25,
+              "tag": "Menu",
+              "title": "Right-click for more",
+              "text": "Rename, download or add files and folders."
+            },
+            {
+              "start": 31,
+              "tag": "Save as",
+              "title": "Save file or project as",
+              "text": "Make a copy anywhere, even in a new folder."
+            }
+          ]
+        },
+        {
+          "tag": "Collaboration",
+          "title": "Collaboration",
+          "text": "Share a project, comment on selected text, and see every change in History.",
+          "duration": "0:55",
+          "video": "media/reagdoc-clip-collaboration.mp4",
+          "poster": "media/reagdoc-clip-collaboration.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Share",
+              "title": "Share with co-authors",
+              "text": "Invite them as editors or viewers."
+            },
+            {
+              "start": 15,
+              "tag": "Comment",
+              "title": "Comment on a sentence",
+              "text": "Select text and leave a comment that stays beside it."
+            },
+            {
+              "start": 35,
+              "tag": "History",
+              "title": "Every change in History",
+              "text": "See who changed what, and when."
+            },
+            {
+              "start": 43,
+              "tag": "Diff",
+              "title": "Highlighted line by line",
+              "text": "Each change is marked in the source."
+            }
+          ]
+        },
+        {
+          "tag": "Citations",
+          "title": "Citations",
+          "text": "Insert references with Cite and check them before you submit.",
+          "duration": "0:45",
+          "video": "media/reagdoc-clip-citations.mp4",
+          "poster": "media/reagdoc-clip-citations.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Cite",
+              "title": "Search your references",
+              "text": "Cite opens every reference in the project."
+            },
+            {
+              "start": 11,
+              "tag": "Insert",
+              "title": "Tick and insert",
+              "text": "The cite command goes in for you."
+            },
+            {
+              "start": 23,
+              "tag": "Check",
+              "title": "Check citations",
+              "text": "Missing, unused or duplicate references, at a glance."
+            },
+            {
+              "start": 31,
+              "tag": "Submit",
+              "title": "Check before submitting",
+              "text": "Then export for arXiv or a journal."
+            }
+          ]
+        },
+        {
+          "tag": "Import",
+          "title": "Import anything",
+          "text": "Bring in a ZIP, a Word document or a GitHub repository as a new project.",
+          "duration": "0:44",
+          "video": "media/reagdoc-clip-import.mp4",
+          "poster": "media/reagdoc-clip-import.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "New",
+              "title": "New project menu",
+              "text": "Start blank, from a template, or import."
+            },
+            {
+              "start": 9,
+              "tag": "Files",
+              "title": "Upload a ZIP or Word file",
+              "text": "Bring an existing LaTeX project or a Word document."
+            },
+            {
+              "start": 21,
+              "tag": "GitHub",
+              "title": "Import from GitHub",
+              "text": "Start from a repository you already have."
+            },
+            {
+              "start": 27,
+              "tag": "Ready",
+              "title": "Compiled and ready",
+              "text": "ReagDoc sets up the project, compiles it, and you keep writing."
+            }
+          ]
+        },
+        {
+          "tag": "Overview",
+          "title": "ReagDoc at a glance",
+          "text": "The homepage, your recent projects and what the editor can do, in under a minute.",
+          "duration": "0:44",
+          "video": "media/reagdoc-clip-welcome.mp4",
+          "poster": "media/reagdoc-clip-welcome.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Browser",
+              "title": "An editor in the browser",
+              "text": "LaTeX for students and researchers, nothing to install."
+            },
+            {
+              "start": 11,
+              "tag": "Projects",
+              "title": "Pick up where you left off",
+              "text": "Sign in and open your recent projects."
+            },
+            {
+              "start": 17,
+              "tag": "Features",
+              "title": "Write, compile, fix, comment",
+              "text": "Errors, Ask AI and comments in one place."
+            },
+            {
+              "start": 25,
+              "tag": "Long docs",
+              "title": "Built for long documents",
+              "text": "Chapters and errors marked on the line, with the fix."
+            }
+          ]
+        },
+        {
+          "tag": "Institutions",
+          "title": "Institute dashboard",
+          "text": "See how each university uses ReagDoc: activation, activity, compiles and success rate.",
+          "duration": "0:23",
+          "video": "media/reagdoc-clip-institute-dashboard.mp4",
+          "poster": "media/reagdoc-clip-institute-dashboard-poster.png",
+          "steps": [
+            {
+              "start": 0,
+              "tag": "Institutions",
+              "title": "Users by institution",
+              "text": "How many people each university has on ReagDoc."
+            },
+            {
+              "start": 5,
+              "tag": "Table",
+              "title": "Activity and compiles per institution",
+              "text": "Activation, activity, compiles and success rate side by side."
+            },
+            {
+              "start": 10.5,
+              "tag": "Privacy",
+              "title": "Small groups hidden",
+              "text": "Numbers for very small groups are not shown."
+            },
+            {
+              "start": 13.5,
+              "tag": "Drill down",
+              "title": "One institution’s own dashboard",
+              "text": "Open a single university for its own view."
+            },
+            {
+              "start": 19,
+              "tag": "Health",
+              "title": "Compiles and failures per day",
+              "text": "Daily compiles and failures at a glance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

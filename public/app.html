@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Reagvis Labs — Product Demos</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <img src="static/logo.png" alt="Reagvis Labs — Guardians of Authenticity">
+    <nav id="nav"></nav>
+    <a class="lock" href="lock">Lock</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="eyebrow" id="eyebrow">Reagvis Products</div>
+    <h1 id="h1">Product demos</h1>
+    <p id="sub"></p>
+    <button class="btn" id="playAll" type="button">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg>
+      Present all demos
+    </button>
+  </div>
+  <div id="sections"></div>
+</main>
+
+<footer><div class="wrap"><span>Confidential · Reagvis Labs Pvt. Ltd. · Dehradun</span><span>Not for distribution</span></div></footer>
+
+<div class="theatre" id="th" role="dialog" aria-modal="true" aria-label="Demo player">
+  <div class="th-bar">
+    <span class="c" id="thCount"></span>
+    <span class="t" id="thTitle"></span>
+    <span class="sp"></span>
+    <button class="icon-btn" id="thPrev" type="button" aria-label="Previous">←</button>
+    <button class="icon-btn" id="thNext" type="button" aria-label="Next">→</button>
+    <button class="icon-btn" id="thFs" type="button">Fullscreen</button>
+    <button class="icon-btn" id="thClose" type="button" aria-label="Close">✕</button>
+  </div>
+  <div class="th-stage" id="thStage"></div>
+  <div class="th-steps" id="thSteps"></div>
+  <div class="th-cap" id="thCap"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
